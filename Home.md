@@ -8,21 +8,19 @@ Welcome to the Assistant Agent documentation!
 
 ### Core Documentation
 
-1. **[Why LangChain?](./Why-LangChain.md)** - Why we chose LangChain over automation tools
-2. **[Architecture](./Architecture.md)** - System design and component overview
-3. **[Agent Guide](./Agent.md)** - How the intelligent agent works
-4. **[Tools Guide](./Tools.md)** - Calculator, Gmail, and Knowledge Search
-5. **[Memory System](./Memory.md)** - Persistent conversation history
-6. **[Deployment](./Deployment.md)** - Docker setup and running
-7. **[Troubleshooting](./Troubleshooting.md)** - Common issues and solutions
+1. **[Architecture](./Architecture.md)** - System design and component overview
+2. **[Agent Guide](./Agent.md)** - How the intelligent agent works
+3. **[Tools Guide](./Tools.md)** - Calculator, Gmail, and Knowledge Search
+4. **[Memory System](./Memory.md)** - Persistent conversation history
+5. **[Deployment](./Deployment.md)** - Docker setup and running
+6. **[Troubleshooting](./Troubleshooting.md)** - Common issues and solutions
 
 ## Getting Started Path
 
 **New users**:
 1. [Main README](../Readme.md) - Get it running
-2. [Why LangChain?](./Why-LangChain.md) - Understand the approach
-3. [Architecture](./Architecture.md) - See the big picture
-4. [Agent Guide](./Agent.md) - Learn how it thinks
+2. [Architecture](./Architecture.md) - See the big picture
+3. [Agent Guide](./Agent.md) - Learn how it thinks
 
 **Having issues?** → [Troubleshooting](./Troubleshooting.md)
 
